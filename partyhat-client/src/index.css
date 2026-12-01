@@ -1,0 +1,46 @@
+/* index.css: page background */
+body {
+  margin: 0;
+  background-color: #f5ede1;
+}
+
+/* HomePage.css */
+.home {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.home h1 {
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 600;
+  font-size: 3.5rem;
+  color: #4a3a2a;
+  margin: 0;
+}
+
+.home button {
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 500;
+  font-size: 1.4rem;
+  padding: 1rem 2.5rem;
+  border: none;
+  border-radius: 999px;
+  background-color: #c89f72;
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(120, 85, 50, 0.2);
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.home button:hover {
+  background-color: #b5895a;
+}
+
+.home button:active {
+  transform: scale(0.97);
+}
