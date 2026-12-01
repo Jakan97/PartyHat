@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PartyHat.Server")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f0b960aefb92543b17b9e6246006db0f60bf5805")]
 [assembly: System.Reflection.AssemblyProductAttribute("PartyHat.Server")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PartyHat.Server")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
